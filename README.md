@@ -14,7 +14,6 @@
   <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=26&duration=2600&pause=900&color=E60012&center=true&vCenter=true&width=900&lines=Alejandro+Dur%C3%B3n+%E2%80%94+Fullstack+Developer;Backend+%7C+APIs+REST+%7C+Cloud+%7C+DevSecOps;NestJS+%E2%80%A2+Laravel+%E2%80%A2+Flutter+%E2%80%A2+AWS;Ingenier%C3%ADa+de+Software+%40+ESEN+%F0%9F%87%B8%F0%9F%87%BB" alt="Alejandro Durón, Fullstack Developer">
 </a>
 
-<img src="https://komarev.com/ghpvc/?username=AlejandroDuron&style=flat&color=E60012&label=visitas" alt="visitas al perfil">
 
 **Jump to:** [🧭 whoami](#whoami) · [🧰 Stack](#stack) · [🚀 Proyectos](#proyectos) · [📫 Contacto](#contacto)
 
@@ -104,6 +103,6 @@ Fuera de clases estudio conceptos de diseño de arquitectura de aplicaciones y c
   <img src="https://img.shields.io/badge/GitHub-1a1a1a?style=for-the-badge&logo=github&logoColor=white" alt="GitHub">
 </a>
 
-<sub><code>status: buscando oportunidades fullstack · 2027</code></sub>
+<sub><code>status: adquiriendo conocimiento siempre · 2027</code></sub>
 
 </div>
