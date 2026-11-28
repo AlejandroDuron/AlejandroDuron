@@ -93,7 +93,7 @@ Fuera de clases estudio conceptos de diseño de arquitectura de aplicaciones y c
 <div align="center">
 
 
-<a href="www.linkedin.com/in/alejandro-durón">
+<a href="https://www.linkedin.com/in/alejandro-dur%C3%B3n">
   <img src="https://img.shields.io/badge/LinkedIn-E60012?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn">
 </a>&nbsp;
 <a href="mailto:20245274@esen.edu.com">
