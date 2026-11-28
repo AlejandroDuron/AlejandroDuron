@@ -92,11 +92,11 @@ Fuera de clases estudio conceptos de diseño de arquitectura de aplicaciones y c
 
 <div align="center">
 
-<!-- Reemplaza los enlaces de abajo con los tuyos -->
-<a href="https://www.linkedin.com/in/TU-USUARIO">
+
+<a href="www.linkedin.com/in/alejandro-durón">
   <img src="https://img.shields.io/badge/LinkedIn-E60012?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn">
 </a>&nbsp;
-<a href="mailto:TU-CORREO@ejemplo.com">
+<a href="mailto:20245274@esen.edu.com">
   <img src="https://img.shields.io/badge/Email-1a1a1a?style=for-the-badge&logo=gmail&logoColor=white" alt="Email">
 </a>&nbsp;
 <a href="https://github.com/AlejandroDuron">
